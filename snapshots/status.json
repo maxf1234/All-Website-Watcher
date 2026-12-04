@@ -1,4 +1,9 @@
 {
+  "benkweller.com-05f687f990": {
+    "down": false,
+    "failures": 0,
+    "url": "https://benkweller.com/pages/tour"
+  },
   "eelstheband.com-8cabdd41c6": {
     "down": false,
     "failures": 0,
@@ -12,7 +17,7 @@
   },
   "neilyoungnews.thrasherswheat.org-c450d68b26": {
     "down": false,
-    "failures": 0,
+    "failures": 1,
     "last_change": "2026-12-04 10:11 UTC",
     "url": "https://neilyoungnews.thrasherswheat.org/?m=1"
   },
@@ -58,7 +63,7 @@
   },
   "www.visitspacecoast.com-8ce6c8518b": {
     "down": false,
-    "failures": 0,
+    "failures": 1,
     "last_change": "2026-12-04 10:11 UTC",
     "url": "https://www.visitspacecoast.com/launches/"
   }
