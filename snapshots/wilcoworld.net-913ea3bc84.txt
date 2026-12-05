@@ -55,14 +55,15 @@ wilco tourdates
 12.04.2026
 Chicago, IL - Chicago Theatre
 An evening with Wilco, 2 sets with an intermission
-Doors 6:30pm
+Doors 7pm
 Show 8pm
 info
 Sold Out
 12.05.2026
-request song
 12.07.2026
 Chicago, IL - Thalia Hall
+Doors 6:30pm
+request song
 12.08.2026
 03.25.2027
 Marrakech, Morocco - March 25, 26, 27, 2027
@@ -1055,6 +1056,7 @@ LINKS:
   https://www.cayamo.com/presale/
   https://www.drphillipscenter.org/show/punch-brothers-and-jeff-tweedy-yyxl
   https://www.eventim.de/artist/wilco/wilco-4293779/?affiliate=V43
+  https://www.eventim.de/en/event/wilco-wilcoworld-tour-tempodrom-22495185/?affiliate=V43
   https://www.neimenster.lu/en/events/wilco/
   https://www.parkerplayhouse.com/events/detail/punch-brothers-jeff-tweedy-2027
   https://www.primaverasound.com/en/porto/tickets-porto
