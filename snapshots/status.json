@@ -17,7 +17,7 @@
   },
   "neilyoungnews.thrasherswheat.org-c450d68b26": {
     "down": true,
-    "failures": 3,
+    "failures": 4,
     "last_change": "2026-12-04 10:11 UTC",
     "url": "https://neilyoungnews.thrasherswheat.org/?m=1"
   },
@@ -34,7 +34,7 @@
   },
   "rosslakeresort.com-d11e6aa517": {
     "down": false,
-    "failures": 1,
+    "failures": 0,
     "last_change": "2026-11-20 01:11 UTC",
     "url": "https://rosslakeresort.com/stay"
   },
@@ -64,7 +64,7 @@
   "www.visitspacecoast.com-8ce6c8518b": {
     "down": false,
     "failures": 0,
-    "last_change": "2026-12-05 01:47 UTC",
+    "last_change": "2026-12-05 09:51 UTC",
     "url": "https://www.visitspacecoast.com/launches/"
   }
 }
