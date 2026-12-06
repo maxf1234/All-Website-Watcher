@@ -29,7 +29,7 @@
   "realyoungarchives.com-fc891438ee": {
     "down": false,
     "failures": 0,
-    "last_change": "2026-12-06 08:05 UTC",
+    "last_change": "2026-12-06 23:15 UTC",
     "url": "https://realyoungarchives.com/"
   },
   "rosslakeresort.com-d11e6aa517": {
@@ -63,7 +63,7 @@
   },
   "www.visitspacecoast.com-8ce6c8518b": {
     "down": false,
-    "failures": 0,
+    "failures": 1,
     "last_change": "2026-12-06 17:01 UTC",
     "url": "https://www.visitspacecoast.com/launches/"
   }
