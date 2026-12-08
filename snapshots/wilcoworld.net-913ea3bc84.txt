@@ -64,10 +64,10 @@ An evening with Wilco, 2 sets with an intermission
 Doors 6:30pm
 Show 8pm
 12.08.2026
-request song
 03.25.2027
 Marrakech, Morocco - March 25, 26, 27, 2027
 www.wilcoinmorocco.com
+request song
 Tickets
 04.20.2027
 Huber Heights, OH - Rose Music Center
@@ -89,6 +89,12 @@ Mesa, AZ - Mesa Amphitheatre
 Tucson, AZ - Linda Ronstadt Music Hall
 05.02.2027
 Joshua Tree, CA - Joshua Tree Retreat Center
+05.04.2027
+San Diego, CA - Humphrey's
+Pre sale starts December 8 @10am PST
+pre sale code: JesusETC
+On sale starts December 11 @10am PST
+05.05.2027
 05.06.2027
 Paso Robles, CA - Vina Robles Amphitheatre
 05.08.2027
@@ -1044,7 +1050,9 @@ LINKS:
   https://wilcoworld.net/tour_date_type/30-june-2027-gardone-riviera-it-anfiteatro-del-vittoriale/
   https://wilcoworld.net/tour_date_type/4-april-2027-knoxville-tn-big-ears-festival/
   https://wilcoworld.net/tour_date_type/4-december-2026-chicago-il-chicago-theatre/
+  https://wilcoworld.net/tour_date_type/4-may-2027-san-diego-ca-humphreys/
   https://wilcoworld.net/tour_date_type/5-december-2026-chicago-il-chicago-theatre/
+  https://wilcoworld.net/tour_date_type/5-may-2027-san-diego-ca-humphreys/
   https://wilcoworld.net/tour_date_type/6-may-2027-paso-robles-ca-vina-robles-amp/
   https://wilcoworld.net/tour_date_type/8-may-2027-los-angeles-ca-the-greek-theater/
   https://wilcoworld.net/tour_date_type/9-may-2027san-francisco-ca-the-fillmore/
@@ -1065,6 +1073,8 @@ LINKS:
   https://www.ticketmaster.be/artist/rock-werchter-festival-tickets/937795?language=en-us
   https://www.ticketmaster.com/event/09006571BBDA9B00
   https://www.ticketmaster.com/event/090065743A3C8B3D
+  https://www.ticketmaster.com/event/0A00658104409926
+  https://www.ticketmaster.com/event/0A0065810445992C
   https://www.ticketmaster.com/event/16006572CBCCC9B2
   https://www.ticketmaster.com/event/1600657473DC286E
   https://www.ticketmaster.com/event/19006574E354A166
