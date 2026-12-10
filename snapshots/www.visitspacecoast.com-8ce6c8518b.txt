@@ -43,8 +43,13 @@ Youtube
 Pinterest
 Get the best views
 Space Coast’s Next Launch Attempt
-Falcon 9 Block 5 | SDA Tranche 2 Transport Layer D Moved to: 12/30/2026
+Falcon 9 Block 5 | Amazon Leo (LF-04) Moved to: 12/19/2026
 Scroll to App Section
+December 19, 2026
+3:53 AM
+Falcon 9 Block 5 | Amazon Leo (LF-04)
+Status: Go
+Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in…
 December 30, 2026
 7:00 PM
 Vulcan VC4L | Dream Chaser CRS 2 Flight 1
@@ -58,8 +63,6 @@ Falcon 9 Block 5 | 5x Astranis MicroGEO
 Five Astranis MicroGEO communications satellite to be inserted in a custom geostationary orbit, from where they conduct on-orbit maneuvers to reach their individual slots. The 5 satellites include: * Apco 1 & Apco 2 (Mexico) * Thaicom-9 (Thailand) * 1x for Orbith (Argentina) * 1x for Orbits Corp (Philippines)
 Terran R | Mars Lander
 Impulse Space’s Mars Lander is designed to support research and development needed for human exploration of Mars.
-Falcon 9 Block 5 | Amazon Leo (LF-04)
-Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in…
 Upcoming Launches
 With NASA, SpaceX, and United Launch Alliance sending rockets to the stars, your chance of catching a launch on your next Space Coast getaway are highly likely.
 This page is automatically updated throughout the day. Download the "Space Coast Launches" app today for the most up to date launch details, live videos, and more information.
