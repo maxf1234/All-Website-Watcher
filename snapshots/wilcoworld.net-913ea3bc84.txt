@@ -52,12 +52,11 @@ Years:
 00
 99
 wilco tourdates
-12.04.2026
+12.05.2026
 Chicago, IL - Chicago Theatre
 An evening with
 info
 Sold Out
-12.05.2026
 12.07.2026
 Chicago, IL - Thalia Hall
 12.08.2026
@@ -88,8 +87,6 @@ Tucson, AZ - Linda Ronstadt Music Hall
 Joshua Tree, CA - Joshua Tree Retreat Center
 05.04.2027
 San Diego, CA - Humphrey's
-Pre sale starts December 8 @10am PST
-pre sale code: JesusETC
 On sale starts December 11 @10am PST
 05.05.2027
 05.06.2027
@@ -1046,7 +1043,6 @@ LINKS:
   https://wilcoworld.net/tour_date_type/30-april-2027-mesa-az-mesa-amp/
   https://wilcoworld.net/tour_date_type/30-june-2027-gardone-riviera-it-anfiteatro-del-vittoriale/
   https://wilcoworld.net/tour_date_type/4-april-2027-knoxville-tn-big-ears-festival/
-  https://wilcoworld.net/tour_date_type/4-december-2026-chicago-il-chicago-theatre/
   https://wilcoworld.net/tour_date_type/4-may-2027-san-diego-ca-humphreys/
   https://wilcoworld.net/tour_date_type/5-december-2026-chicago-il-chicago-theatre/
   https://wilcoworld.net/tour_date_type/5-may-2027-san-diego-ca-humphreys/
