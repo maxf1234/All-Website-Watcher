@@ -20,6 +20,10 @@ Open Navigation Menu
 [image: Nick Paumgarten head shot - The New Yorker]
 Nick Paumgarten
 Nick Paumgarten has been a staff writer at The New Yorker since 2005. Prior to that, he was an editor of the Talk of the Town. He has reported on a wide range of subjects, including hockey , politics , finance , art , music , food , technology , mountaineering , sports-talk radio , elevators , boxer-bartenders , commuters , and canoes . He is the author of “ The Intangibles: Friendship, Fatherhood, and the Love of the Game ” (November, 2026).
+The Analog Age
+Margaret Glaspy Gets the Music Out
+On the heels of her new album, “I Am Both,” the singer reflects on ditching technology and going manual, including using Cormac McCarthy’s typewriter of choice.
+December 14, 2026
 Dept. of Hype
 Janja Garnbret Gets Pumped
 On her first visit to Manhattan, the competitive climber stops by an indoor gym to scale a New York wall and contemplates her niche superstardom.
@@ -94,10 +98,6 @@ March 3, 2025
 The Humans Teaching Birds to Migrate
 From the daily newsletter: Nick Paumgarten on saving a species. Plus: the fracturing of conservative Christians; a film-critic legend on the Hollywood slop of the sixties; and this week’s Laugh Lines.
 February 18, 2025
-The Control of Nature
-The Long Flight to Teach an Endangered Ibis Species to Migrate
-Our devastation of nature is so extreme that reversing even a small part of it requires painstaking, quixotic efforts.
-February 10, 2025
 More Stories
 Sections
 Crossword
@@ -140,6 +140,7 @@ LINKS:
   https://www.linkedin.com/company/the-new-yorker/
   https://www.newyorker.com/
   https://www.newyorker.com/100
+  https://www.newyorker.com/2026-in-review
   https://www.newyorker.com/about/accessibility-help
   https://www.newyorker.com/about/careers
   https://www.newyorker.com/about/contact
@@ -154,7 +155,6 @@ LINKS:
   https://www.newyorker.com/contributors/nick-paumgarten?page=2
   https://www.newyorker.com/crossword-puzzles-and-games
   https://www.newyorker.com/culture
-  https://www.newyorker.com/culture/2026-in-review
   https://www.newyorker.com/fiction-and-poetry
   https://www.newyorker.com/gift-guides
   https://www.newyorker.com/goings-on
@@ -173,7 +173,6 @@ LINKS:
   https://www.newyorker.com/magazine/2016/08/29/damon-baehrel-the-most-exclusive-restaurant-in-america
   https://www.newyorker.com/magazine/2018/04/23/a-voyage-along-trumps-wall
   https://www.newyorker.com/magazine/2018/10/22/the-prophets-of-cryptocurrency-survey-the-boom-and-bust
-  https://www.newyorker.com/magazine/2025/02/17/the-long-flight-to-teach-an-endangered-ibis-species-to-migrate
   https://www.newyorker.com/magazine/2025/03/10/a-fans-notes-on-the-spectacle-of-super-bowl-week
   https://www.newyorker.com/magazine/2025/03/31/alabaster-deplume-grapples-with-it
   https://www.newyorker.com/magazine/2025/04/14/another-round-with-peter-wolf
@@ -191,6 +190,7 @@ LINKS:
   https://www.newyorker.com/magazine/2026/10/12/ellen-alliens-hill-of-sound
   https://www.newyorker.com/magazine/2026/11/02/how-jim-morrison-surmounted-tragedy-and-skied-down-everest
   https://www.newyorker.com/magazine/2026/12/14/janja-garnbret-gets-pumped
+  https://www.newyorker.com/magazine/2026/12/21/margaret-glaspy-gets-the-music-out
   https://www.newyorker.com/news
   https://www.newyorker.com/newsletter
   https://www.newyorker.com/newsletter/the-daily/skiing-down-everest-after-tragedy

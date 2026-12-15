@@ -52,12 +52,11 @@ Years:
 00
 99
 wilco tourdates
-12.07.2026
+12.08.2026
 Chicago, IL - Thalia Hall
 An evening with
 info
 Sold Out
-12.08.2026
 03.25.2027
 Marrakech, Morocco - March 25, 26, 27, 2027
 www.wilcoinmorocco.com
@@ -1045,7 +1044,6 @@ LINKS:
   https://wilcoworld.net/tour_date_type/6-may-2027-paso-robles-ca-vina-robles-amp/
   https://wilcoworld.net/tour_date_type/8-may-2027-los-angeles-ca-the-greek-theater/
   https://wilcoworld.net/tour_date_type/9-may-2027san-francisco-ca-the-fillmore/
-  https://wilcoworld.net/tour_date_type/announce-10-812pm-7-dec-2026-chicago-il-thalia-hall/
   https://wilcoworld.net/tour_date_type/announce-10-812pm-8-dec-2026-chicago-il-thalia-hall/
   https://wilcoworld.net/wilcomusic/
   https://www.axs.com/events/1705070/an-evening-with-wilco-tickets
