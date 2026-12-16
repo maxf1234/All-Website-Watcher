@@ -52,15 +52,11 @@ Years:
 00
 99
 wilco tourdates
-12.08.2026
-Chicago, IL - Thalia Hall
-An evening with
-info
-Sold Out
 03.25.2027
 Marrakech, Morocco - March 25, 26, 27, 2027
 www.wilcoinmorocco.com
 request song
+info
 Tickets
 04.20.2027
 Huber Heights, OH - Rose Music Center
@@ -82,6 +78,7 @@ Mesa, AZ - Mesa Amphitheatre
 Tucson, AZ - Linda Ronstadt Music Hall
 05.02.2027
 Joshua Tree, CA - Joshua Tree Retreat Center
+Sold Out
 05.04.2027
 San Diego, CA - Humphrey's
 05.05.2027
@@ -152,6 +149,11 @@ FEBRUARY 26 - MARCH 5 2027
 04.04.2027
 Knoxville, TN - Big Ears Festival
 Jeff Tweedy solo with full band
+04.16.2027
+Chicago, IL - Vic Theatre
+Jeff solo benefit show
+on sale December 18
+04.17.2027
 Request a song for the show at venue
 Choose a song
 (Don't Fear) The Reaper [Blue Öyster Cult cover]
@@ -1009,7 +1011,9 @@ LINKS:
   https://wilcoworld.net/tour_date_type/14-may-2027san-francisco-ca-the-fillmore/
   https://wilcoworld.net/tour_date_type/15-june-2027-murcia-es-mamba-garden/
   https://wilcoworld.net/tour_date_type/15-may-2027sacramento-ca-channel-24/
+  https://wilcoworld.net/tour_date_type/16-april-2027-chicago-il-vic-theatre/
   https://wilcoworld.net/tour_date_type/16-june-2027-sevilla-es-cartuja-center-cite/
+  https://wilcoworld.net/tour_date_type/17-april-2027-chicago-il-vic-theatre/
   https://wilcoworld.net/tour_date_type/17-feb-2027-york-pa-appell-cpa/
   https://wilcoworld.net/tour_date_type/18-june-2027-vitoria-gasteiz-es-azkena-rock-festival/
   https://wilcoworld.net/tour_date_type/19-feb-2027-charlottesville-va-the-paramount-theater/
@@ -1044,10 +1048,11 @@ LINKS:
   https://wilcoworld.net/tour_date_type/6-may-2027-paso-robles-ca-vina-robles-amp/
   https://wilcoworld.net/tour_date_type/8-may-2027-los-angeles-ca-the-greek-theater/
   https://wilcoworld.net/tour_date_type/9-may-2027san-francisco-ca-the-fillmore/
-  https://wilcoworld.net/tour_date_type/announce-10-812pm-8-dec-2026-chicago-il-thalia-hall/
   https://wilcoworld.net/wilcomusic/
   https://www.axs.com/events/1705070/an-evening-with-wilco-tickets
   https://www.axs.com/events/1709114/an-evening-with-wilco-tickets
+  https://www.axs.com/events/1734310/jeff-tweedy-tickets
+  https://www.axs.com/events/1734313/jeff-tweedy-tickets
   https://www.billetlugen.dk/event/22434899/?affiliate=SB9&exclusive_dealid=200395
   https://www.cayamo.com/presale/
   https://www.drphillipscenter.org/show/punch-brothers-and-jeff-tweedy-yyxl
