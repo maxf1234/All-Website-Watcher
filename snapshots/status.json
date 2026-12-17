@@ -17,8 +17,8 @@
   },
   "neilyoungnews.thrasherswheat.org-c450d68b26": {
     "down": false,
-    "failures": 1,
-    "last_change": "2026-12-16 22:36 UTC",
+    "failures": 0,
+    "last_change": "2026-12-17 23:31 UTC",
     "url": "https://neilyoungnews.thrasherswheat.org/?m=1"
   },
   "phishrumors.com-eb2dd85f5b": {
@@ -64,7 +64,7 @@
   "www.visitspacecoast.com-8ce6c8518b": {
     "down": false,
     "failures": 0,
-    "last_change": "2026-12-17 15:42 UTC",
+    "last_change": "2026-12-17 23:31 UTC",
     "url": "https://www.visitspacecoast.com/launches/"
   }
 }
