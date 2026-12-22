@@ -17,7 +17,7 @@
   },
   "neilyoungnews.thrasherswheat.org-c450d68b26": {
     "down": true,
-    "failures": 3,
+    "failures": 4,
     "last_change": "2026-12-21 23:50 UTC",
     "url": "https://neilyoungnews.thrasherswheat.org/?m=1"
   },
@@ -64,7 +64,7 @@
   "www.visitspacecoast.com-8ce6c8518b": {
     "down": false,
     "failures": 0,
-    "last_change": "2026-12-22 19:14 UTC",
+    "last_change": "2026-12-22 23:52 UTC",
     "url": "https://www.visitspacecoast.com/launches/"
   }
 }
