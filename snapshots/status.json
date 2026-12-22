@@ -12,12 +12,12 @@
   "katmailand.com-74ab02a635": {
     "down": false,
     "failures": 0,
-    "last_change": "2026-12-21 23:50 UTC",
+    "last_change": "2026-12-22 04:36 UTC",
     "url": "https://katmailand.com/brooks-lodge-lottery/"
   },
   "neilyoungnews.thrasherswheat.org-c450d68b26": {
     "down": false,
-    "failures": 0,
+    "failures": 1,
     "last_change": "2026-12-21 23:50 UTC",
     "url": "https://neilyoungnews.thrasherswheat.org/?m=1"
   },
@@ -47,7 +47,7 @@
   "www.hodinkee.com-dd8c17120c": {
     "down": false,
     "failures": 0,
-    "last_change": "2026-12-21 23:50 UTC",
+    "last_change": "2026-12-22 04:36 UTC",
     "url": "https://www.hodinkee.com/"
   },
   "www.newyorker.com-3845497ef1": {
