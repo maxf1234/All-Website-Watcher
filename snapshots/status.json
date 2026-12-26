@@ -12,12 +12,12 @@
   "katmailand.com-74ab02a635": {
     "down": false,
     "failures": 0,
-    "last_change": "2026-12-26 07:51 UTC",
+    "last_change": "2026-12-26 22:45 UTC",
     "url": "https://katmailand.com/brooks-lodge-lottery/"
   },
   "neilyoungnews.thrasherswheat.org-c450d68b26": {
     "down": false,
-    "failures": 0,
+    "failures": 1,
     "last_change": "2026-12-24 17:28 UTC",
     "url": "https://neilyoungnews.thrasherswheat.org/?m=1"
   },
@@ -65,7 +65,7 @@
   "www.visitspacecoast.com-8ce6c8518b": {
     "down": false,
     "failures": 0,
-    "last_change": "2026-12-26 19:05 UTC",
+    "last_change": "2026-12-26 22:45 UTC",
     "url": "https://www.visitspacecoast.com/launches/"
   }
 }
