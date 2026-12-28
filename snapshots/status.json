@@ -17,7 +17,7 @@
   },
   "neilyoungnews.thrasherswheat.org-c450d68b26": {
     "down": false,
-    "failures": 0,
+    "failures": 1,
     "last_change": "2026-12-28 03:24 UTC",
     "url": "https://neilyoungnews.thrasherswheat.org/?m=1"
   },
@@ -54,7 +54,7 @@
   "www.newyorker.com-3845497ef1": {
     "down": false,
     "failures": 0,
-    "last_change": "2026-12-15 08:29 UTC",
+    "last_change": "2026-12-28 12:07 UTC",
     "url": "https://www.newyorker.com/contributors/nick-paumgarten"
   },
   "www.unitedcardevents.com-ad5258fec1": {
@@ -65,7 +65,7 @@
   "www.visitspacecoast.com-8ce6c8518b": {
     "down": false,
     "failures": 0,
-    "last_change": "2026-12-28 03:24 UTC",
+    "last_change": "2026-12-28 12:07 UTC",
     "url": "https://www.visitspacecoast.com/launches/"
   }
 }
