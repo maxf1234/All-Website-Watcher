@@ -56,14 +56,14 @@ Atlas V N22 | Starliner-1
 Starliner-1 is the first operational flight of a Starliner spacecraft to the International Space Station as part of NASA’s Commercial Crew Program. Due to problems with the Starliner spacecraft’s RCS attitude control system during the Crew Flight Test mission in 2024, this mission has been re-scoped to not carry a…
 January 30, 2027
 7:00 PM
-Falcon 9 Block 5 | Amazon Leo (LF-06)
-Status: TBD
 Falcon 9 Block 5 | SDA Tranche 2 Transport Layer C
+Status: TBD
 Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Transport Layer.
 Falcon 9 Block 5 | Axiom Space Mission 5
 This is a Crew Dragon flight for a private company Axiom Space. The mission will carry a professionally trained commander alongside three private astronauts to and from the International Space Station for a month.
 Starship | Starlink Group 30-1 (Starship Flight 17)
 17th test flight of the two-stage Starship launch vehicle and 6th flight of Starship V3. 4th Starship flight to deploy Starlink satellites (Starlink Group 30-1) into Low Earth Orbit. Currently planned to be the first ever Starship launch from Cape Canaveral, Florida.
+Falcon 9 Block 5 | Amazon Leo (LF-06)
 Upcoming Launches
 With NASA, SpaceX, and United Launch Alliance sending rockets to the stars, your chance of catching a launch on your next Space Coast getaway are highly likely.
 This page is automatically updated throughout the day. Download the "Space Coast Launches" app today for the most up to date launch details, live videos, and more information.
